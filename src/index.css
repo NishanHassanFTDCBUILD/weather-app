@@ -1,0 +1,70 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, Arial, sans-serif;
+  background: linear-gradient(160deg, #0ea5e9, #6366f1);
+  min-height: 100vh;
+  padding: 40px 16px;
+  color: #0f172a;
+}
+
+.app {
+  max-width: 520px;
+  margin: auto;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 24px;
+  border-radius: 18px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+h1 { font-size: 24px; }
+h3 { margin: 20px 0 10px; font-size: 16px; color: #475569; }
+
+button {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #0ea5e9;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+button:hover { opacity: 0.9; }
+.unit-btn { background: #6366f1; }
+
+.search { display: flex; gap: 8px; }
+.search input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.recent { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 10px; font-size: 13px; color: #64748b; }
+.recent button { background: #e0f2fe; color: #0369a1; padding: 4px 10px; font-size: 13px; }
+
+.loader, .error { text-align: center; padding: 30px 0; font-size: 16px; }
+.error { color: #dc2626; }
+
+.current { text-align: center; margin-top: 20px; }
+.current h2 { font-size: 22px; }
+.big-icon { font-size: 64px; margin: 8px 0; }
+.temp { font-size: 52px; font-weight: bold; }
+.label { color: #475569; margin-bottom: 16px; }
+
+.details { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.details div { background: #f1f5f9; border-radius: 10px; padding: 10px; display: flex; flex-direction: column; gap: 4px; }
+.details span { font-size: 12px; color: #64748b; }
+
+.forecast { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
+.day { background: #f1f5f9; border-radius: 10px; padding: 10px 4px; text-align: center; font-size: 13px; }
+.day-icon { font-size: 26px; margin: 4px 0; }
+.min { color: #94a3b8; }
+
+@media (max-width: 420px) {
+  .temp { font-size: 42px; }
+  .day { font-size: 11px; }
+}
